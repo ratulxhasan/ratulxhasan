@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.readme-prose {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.readme-prose h1,
+.readme-prose h2,
+.readme-prose h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.readme-prose h2 {
+  font-size: 1.25rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(113, 113, 122, 0.25);
+}
+
+.readme-prose h3 {
+  font-size: 1.05rem;
+}
+
+.readme-prose ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.readme-prose li + li {
+  margin-top: 0.35rem;
+}
+
+.readme-prose p {
+  margin-bottom: 1rem;
+}
+
+.readme-prose a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .readme-prose a {
+  color: #60a5fa;
+}
+
+.readme-prose img {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+  margin: 0.2rem;
+}
+
+.readme-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.875rem;
+}
+
+.readme-prose th,
+.readme-prose td {
+  text-align: left;
+  padding: 0.625rem 0.75rem;
+  border-bottom: 1px solid rgba(113, 113, 122, 0.25);
+}
+
+.readme-prose hr {
+  border: 0;
+  border-top: 1px solid rgba(113, 113, 122, 0.25);
+  margin: 1.5rem 0;
+}
