@@ -6,6 +6,8 @@ export interface GitHubProfile {
   website: string;
   email: string;
   githubUrl: string;
+  telegramUrl: string;
+  telegramChannelUrl: string;
   publicRepos: number | null;
   followers: number | null;
   following: number | null;

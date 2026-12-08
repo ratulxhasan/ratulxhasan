@@ -144,6 +144,38 @@ export function ContactSection({ profile, nameInputRef }: ContactSectionProps) {
                   </a>
                 </div>
               </div>
+
+              <div className="flex items-center justify-between gap-4">
+                <div>
+                  <span className="block text-xs text-zinc-500 dark:text-zinc-400">Telegram</span>
+                  <a
+                    href={profile.telegramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-sm font-medium text-zinc-900 dark:text-zinc-100 hover:text-blue-600 dark:hover:text-blue-400 inline-flex items-center gap-1"
+                  >
+                    <span>t.me/itsmeratul</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-center justify-between gap-4">
+                <div>
+                  <span className="block text-xs text-zinc-500 dark:text-zinc-400">
+                    All in One (Telegram)
+                  </span>
+                  <a
+                    href={profile.telegramChannelUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-sm font-medium text-zinc-900 dark:text-zinc-100 hover:text-blue-600 dark:hover:text-blue-400 inline-flex items-center gap-1"
+                  >
+                    <span>t.me/allonebd</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
 

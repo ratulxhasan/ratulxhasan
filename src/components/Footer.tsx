@@ -13,7 +13,7 @@ export function Footer({ profile }: FooterProps) {
         <p>
           © <span className="font-mono tabular-nums">{year}</span> {profile.name} · @{profile.username}
         </p>
-        <div className="flex items-center gap-5">
+        <div className="flex flex-wrap items-center gap-5">
           <a
             href={profile.githubUrl}
             target="_blank"
@@ -21,6 +21,22 @@ export function Footer({ profile }: FooterProps) {
             className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors"
           >
             GitHub
+          </a>
+          <a
+            href={profile.telegramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors"
+          >
+            Telegram
+          </a>
+          <a
+            href={profile.telegramChannelUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors"
+          >
+            All in One
           </a>
           <a
             href={profile.website}

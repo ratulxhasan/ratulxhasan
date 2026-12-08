@@ -8,6 +8,8 @@
 
 [![Website](https://img.shields.io/badge/Website-rebornlive.pages.dev-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://rebornlive.pages.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-ratulxhasan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ratulxhasan)
+[![Telegram](https://img.shields.io/badge/Telegram-@itsmeratul-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/itsmeratul)
+[![All In One](https://img.shields.io/badge/All_in_One-@allonebd-0284C7?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/allonebd)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-4F46E5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ratulhasan2a@gmail.com)
 
 </div>
@@ -19,7 +21,7 @@
 - Building responsive web applications, developer tools, and full-stack digital products
 - Currently focused on modern **TypeScript**, **React**, **Node.js**, and scalable backend workflows
 - Exploring clean UI architecture, API performance, and automation
-- Portfolio & live project hub: **[rebornlive.pages.dev](https://rebornlive.pages.dev)**
+- Portfolio & live project hub: **[rebornlive.pages.dev](https://rebornlive.pages.dev)** · Telegram: **[t.me/itsmeratul](https://t.me/itsmeratul)** · Community: **[All in One](https://t.me/allonebd)**
 
 ---
 
