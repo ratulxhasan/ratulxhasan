@@ -39,14 +39,6 @@ export function Footer({ profile }: FooterProps) {
             All in One
           </a>
           <a
-            href={profile.website}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors"
-          >
-            rebornlive.pages.dev
-          </a>
-          <a
             href={`mailto:${profile.email}`}
             className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors"
           >

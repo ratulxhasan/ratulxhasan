@@ -86,12 +86,12 @@ export function StackAndReadmeSection({
                 Full Stack Developer · @{profile.username}
               </p>
               <a
-                href={profile.website}
+                href={profile.telegramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block font-mono text-xs text-blue-600 dark:text-blue-400 hover:underline truncate max-w-full"
               >
-                {profile.website.replace(/^https?:\/\//, '')}
+                t.me/itsmeratul
               </a>
             </div>
           </div>

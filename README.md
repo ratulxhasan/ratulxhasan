@@ -6,7 +6,6 @@
 
 <br />
 
-[![Website](https://img.shields.io/badge/Website-rebornlive.pages.dev-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://rebornlive.pages.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-ratulxhasan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ratulxhasan)
 [![Telegram](https://img.shields.io/badge/Telegram-@itsmeratul-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/itsmeratul)
 [![All In One](https://img.shields.io/badge/All_in_One-@allonebd-0284C7?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/allonebd)
@@ -21,7 +20,7 @@
 - Building responsive web applications, developer tools, and full-stack digital products
 - Currently focused on modern **TypeScript**, **React**, **Node.js**, and scalable backend workflows
 - Exploring clean UI architecture, API performance, and automation
-- Portfolio & live project hub: **[rebornlive.pages.dev](https://rebornlive.pages.dev)** · Telegram: **[t.me/itsmeratul](https://t.me/itsmeratul)** · Community: **[All in One](https://t.me/allonebd)**
+- GitHub: **[github.com/ratulxhasan](https://github.com/ratulxhasan)** · Telegram: **[t.me/itsmeratul](https://t.me/itsmeratul)** · Community: **[All in One](https://t.me/allonebd)**
 
 ---
 
@@ -49,7 +48,6 @@
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **RebornLive** | Live web platform and digital showcase deployed on Cloudflare Pages | JavaScript, Web | [Live Site](https://rebornlive.pages.dev) |
 | **Developer Portfolio & GitHub Hub** | Interactive full-stack portfolio with live GitHub integration and README studio | React, TypeScript, Express | [Repository](https://github.com/ratulxhasan/ratulxhasan) |
 
 ---

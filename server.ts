@@ -60,29 +60,6 @@ const inquiries: InquiryRecord[] = [];
 
 const CURATED_PROJECTS: ProjectItem[] = [
   {
-    id: 'featured-rebornlive',
-    name: 'rebornlive',
-    title: 'RebornLive',
-    description:
-      'Live web platform and digital showcase deployed on Cloudflare Pages for rapid edge delivery.',
-    details:
-      'Built as a responsive web hub focused on fast global loading, clean visual hierarchy, and reliable static edge hosting via Cloudflare Pages.',
-    language: 'JavaScript',
-    stack: ['JavaScript', 'HTML5', 'CSS3', 'Cloudflare Pages'],
-    stars: 0,
-    forks: 0,
-    updatedAt: '2026-12-01T00:00:00Z',
-    repoUrl: 'https://github.com/ratulxhasan',
-    liveUrl: 'https://rebornlive.pages.dev',
-    featured: true,
-    imageUrl: '/src/assets/images/project_rebornlive_showcase_1796754364672.jpg',
-    highlights: [
-      'Deployed on Cloudflare Pages edge network',
-      'Responsive desktop and mobile layout',
-      'Streamlined media and project presentation',
-    ],
-  },
-  {
     id: 'featured-ratulxhasan',
     name: 'ratulxhasan',
     title: 'GitHub Profile & Portfolio Hub',
@@ -233,12 +210,6 @@ async function fetchPortfolioData(forceRefresh = false): Promise<PortfolioData> 
     const mergedProjects: ProjectItem[] = [];
     const seen = new Set<string>();
 
-    const reborn = curatedByName.get('rebornlive');
-    if (reborn) {
-      mergedProjects.push(reborn);
-      seen.add('rebornlive');
-    }
-
     for (const repo of liveRepos) {
       const key = repo.name.toLowerCase();
       if (seen.has(key)) continue;
@@ -264,7 +235,10 @@ async function fetchPortfolioData(forceRefresh = false): Promise<PortfolioData> 
         userJson.bio ||
         'Full Stack Developer building responsive web applications, developer tools, and digital experiences.',
       location: userJson.location || 'Bangladesh',
-      website: userJson.blog || 'https://rebornlive.pages.dev',
+      website:
+        userJson.blog && !userJson.blog.toLowerCase().includes('rebornlive.pages.dev')
+          ? userJson.blog
+          : '',
       email: 'ratulhasan2a@gmail.com',
       githubUrl: userJson.html_url || `https://github.com/${GITHUB_USERNAME}`,
       telegramUrl: 'https://t.me/itsmeratul',
@@ -309,7 +283,7 @@ function buildFallbackPortfolio(
     name: 'Ratul Hasan',
     bio: 'Full Stack Developer & Tech Enthusiast building responsive web projects and practical digital tools.',
     location: 'Bangladesh',
-    website: 'https://rebornlive.pages.dev',
+    website: '',
     email: 'ratulhasan2a@gmail.com',
     githubUrl: `https://github.com/${GITHUB_USERNAME}`,
     telegramUrl: 'https://t.me/itsmeratul',

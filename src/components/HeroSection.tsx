@@ -28,9 +28,9 @@ export function HeroSection({ profile, theme, onThemeChange }: HeroSectionProps)
       value: 'Full-Stack Web',
     },
     {
-      label: 'Live Showcase',
-      value: 'rebornlive.pages.dev',
-      href: profile.website,
+      label: 'Telegram',
+      value: 't.me/itsmeratul',
+      href: profile.telegramUrl,
     },
   ];
 
